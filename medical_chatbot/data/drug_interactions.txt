@@ -1,0 +1,13 @@
+Ibuprofen + Aspirin: Increased risk of bleeding.
+Paracetamol + Warfarin: Increased risk of bleeding if paracetamol taken regularly at high doses.
+Amoxicillin + Methotrexate: Amoxicillin can increase methotrexate toxicity.
+Clopidogrel + Omeprazole: Omeprazole can reduce the effectiveness of clopidogrel.
+Simvastatin + Amiodarone: Increased risk of myopathy/rhabdomyolysis.
+Sildenafil + Nitrates (e.g., Nitroglycerin): Risk of severe hypotension.
+Lithium + NSAIDs: NSAIDs can increase lithium levels, risking toxicity.
+MAOIs + SSRIs: Risk of serotonin syndrome.
+Digoxin + Verapamil: Verapamil can increase digoxin levels.
+Warfarin + Amiodarone: Amiodarone increases warfarin's effect, risking bleeding.
+Grapefruit juice + Statins: Grapefruit juice can increase statin levels.
+Alcohol + Sedatives: Increased sedation and respiratory depression.
+Alcohol + Paracetamol: Increased risk of liver toxicity.

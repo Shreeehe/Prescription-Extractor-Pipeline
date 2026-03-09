@@ -1,0 +1,16 @@
+Paracetamol: Max 4000mg/day.
+Ibuprofen: Max 3200mg/day. Over 1200mg/day requires prescription.
+Aspirin: Max 4000mg/day.
+Amoxicillin: Standard dose 500mg 3 times a day. Max 3g/day for severe infections.
+Azithromycin: Standard dose 500mg on day 1, then 250mg once daily for 4 days.
+Ciprofloxacin: Max 1500mg/day.
+Metformin: Max 2550mg/day.
+Atorvastatin: Max 80mg/day.
+Lisinopril: Max 80mg/day.
+Amlodipine: Max 10mg/day.
+Levothyroxine: Dose varies, usually max 300mcg/day.
+Omeprazole: Max 40mg/day for most indications, up to 120mg/day for hypersecretory conditions.
+Metoprolol: Max 400mg/day.
+Losartan: Max 100mg/day.
+Gabapentin: Max 3600mg/day.
+Sertraline: Max 200mg/day.

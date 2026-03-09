@@ -1,0 +1,7 @@
+python-dotenv
+google-genai
+langgraph
+langchain-core
+pinecone-client
+pillow
+sqlite3
